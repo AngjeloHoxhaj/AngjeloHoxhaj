@@ -3,7 +3,7 @@
 
 Informatics & Telematics student at Harokopio University of Athens.
 
-Currently focusing on **AI/ML, Distributed Systems, and Systems Programming**, while building self-hosted tools on Linux.
+Currently focusing on **AI/ML and Distributed Systems**, while building self-hosted tools on Linux.
 
 ### Languages & Tools
 - **Languages:** Python, Java, C, Haskell, Prolog, SQL
